@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.45;
+  color: #1e2633;
+  background: #f2f5fb;
+}
+
+.topbar,
+.site-footer {
+  width: 100%;
+  max-width: 1100px;
+}
+
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  font-size: 0.78rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+.intro {
+  width: 62rem;
+}
+
+.quick-help {
+  display: block;
+}
+
+
+.page-shell {
+  width: 100%;
+  max-width: 1140px;
+}
+
+.main-card {
+  display: block;
+  width: 100%;
+  max-width: 860px;
+}
+
+
+.side-card {
+  width: 360px;
+  display: inline;
+  padding: 1.25rem;
+  margin-left: 1rem;
+  background: #ffffff;
+  border: 1px solid #d5deec;
+}
+
+.section-title {
+  margin-bottom: 0.75rem;
+}
+
+.meta-line {
+  margin-top: 0;
+}
+
+.meta-label {
+  display: inline;
+}
+
+.meta-value {
+  font-weight: 600;
+}
+
+.badge-list {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.badge {
+  display: inline-block;
+}
+
+.feature-card {
+  display: block;
+}
+
+
+.hero-visual {
+  width: 100%;
+  max-width: 100%;
+}
+
+.footer-note {
+  margin-bottom: 0;
+}
+
+ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
